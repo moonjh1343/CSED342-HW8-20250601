@@ -16,7 +16,7 @@ Complete this table after training the baseline model (Problem 2). Include the s
 
 | Model | Validation PPL ↓ | Test PPL ↓ | Parameters |
 | :--- | ---: | ---: | ---: |
-| Baseline (Problem 2) | [TODO] | [TODO] | [TODO] |
+| Baseline (Problem 2) | 8.2168 | 8.0718 | 4,902,400 |
 
 **Report:** [Final report PDF](report/final_report.pdf) (create the `report/` directory yourself).
 
@@ -152,8 +152,24 @@ Keep the optional model within 5M parameters and use the same dataset and evalua
 
 | Method / change (optional) | Validation PPL ↓ | Parameters |
 | :--- | ---: | ---: |
-| Baseline (Problem 2) | [TODO] | [TODO] |
-| Your experiment | [TODO] | [TODO] |
+| Baseline (Problem 2) | 8.2168 | 4,902,400 |
+| r0: learning rate 1e-3 (post-norm) | 184.0402 | 4,902,400 |
+| r1: pre-norm | 6.8578 | 4,902,912 |
+| r2: pre-norm + learning rate 1e-3 | 5.6187 | 4,902,912 |
+| r3: r2 + dropout 0 | 5.2881 | 4,902,912 |
+| r4: r3 + RoPE | 5.1627 | 4,870,144 |
+| r5: r4 + SwiGLU | 4.9409 | 4,850,176 |
+| r6: r5 + batch size 64 | 4.8209 | 4,850,176 |
+| **r7: r6 + dropout 0.1 (final)** | **4.3489** | **4,850,176** |
+
+Each row changes one setting from the row above it (r0 and r1 change the baseline). All runs use seed 2026 on one GTX 2080 Ti; r6 and r7 see 4x more training tokens than the others. The analysis is in the report. Per-run logs, metrics and samples are in `results/`, and every `best.pt` is in `runs/`.
+
+Train the final refined model alone:
+
+```bash
+HW8_PRESET=rope_swiglu_drop python train.py --module model_refined --config configs/lr1e-3_bs64.json --out runs/refinement --device auto
+python evaluate.py --module model_refined --checkpoint runs/refinement/best.pt --split val
+```
 
 Add rows as needed if you attempt this problem; otherwise, you may omit this table. Make a separate, meaningful commit for each improvement or experiment, and push your changes to GitHub as you work.
 
