@@ -35,6 +35,25 @@ $$
 
 If every correct token receives probability 0.5, PPL is 2; if each receives 0.25, PPL is 4. **Lower PPL is better** on the same dataset and tokenizer. The evaluation script calculates PPL automatically.
 
+### Reproduce
+
+```bash
+python -m unittest discover -s tests -v
+
+# Problem 2
+python train.py --out runs/baseline --device auto
+python evaluate.py --checkpoint runs/baseline/best.pt --split val
+python evaluate.py --checkpoint runs/baseline/best.pt --split test
+python sample.py --checkpoint runs/baseline/best.pt --prompt "Once upon a time"
+
+# All runs, including Problem 3 (needs a GPU; finished runs are skipped)
+bash scripts/run_all.sh
+# The same as a Slurm job
+sbatch -p PARTITION scripts/cluster.sbatch
+```
+
+Logs, metrics and samples of each run are written to `results/`.
+
 ## Grading
 
 | Component | Points |
