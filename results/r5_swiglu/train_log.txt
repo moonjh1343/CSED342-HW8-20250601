@@ -1,0 +1,104 @@
+model_refined (BPE-512): 4,850,176 params, 3,457,246 train tokens, device=cuda
+step=0 val_ppl=538.5749 val_bpb=3.8941
+step=100 val_ppl=27.4395 val_bpb=2.0508
+train_loss=3.4641 cumulative_train_seconds=2.07
+step=200 val_ppl=15.7103 val_bpb=1.7055
+train_loss=2.7548 cumulative_train_seconds=3.89
+step=300 val_ppl=12.3962 val_bpb=1.5588
+train_loss=2.5150 cumulative_train_seconds=5.89
+step=400 val_ppl=10.7680 val_bpb=1.4716
+train_loss=2.2744 cumulative_train_seconds=7.73
+step=500 val_ppl=9.8031 val_bpb=1.4134
+train_loss=2.2568 cumulative_train_seconds=9.85
+step=600 val_ppl=9.2886 val_bpb=1.3801
+train_loss=2.2353 cumulative_train_seconds=11.71
+step=700 val_ppl=8.7758 val_bpb=1.3449
+train_loss=2.1310 cumulative_train_seconds=14.13
+step=800 val_ppl=8.3004 val_bpb=1.3104
+train_loss=1.9270 cumulative_train_seconds=16.29
+step=900 val_ppl=8.0796 val_bpb=1.2937
+train_loss=2.1159 cumulative_train_seconds=18.46
+step=1000 val_ppl=7.8258 val_bpb=1.2740
+train_loss=2.1491 cumulative_train_seconds=20.45
+step=1100 val_ppl=7.5304 val_bpb=1.2501
+train_loss=1.9301 cumulative_train_seconds=22.46
+step=1200 val_ppl=7.3360 val_bpb=1.2339
+train_loss=2.0022 cumulative_train_seconds=24.73
+step=1300 val_ppl=7.2162 val_bpb=1.2237
+train_loss=1.8227 cumulative_train_seconds=26.53
+step=1400 val_ppl=7.0468 val_bpb=1.2090
+train_loss=1.9084 cumulative_train_seconds=28.62
+step=1500 val_ppl=6.9051 val_bpb=1.1964
+train_loss=1.9137 cumulative_train_seconds=30.78
+step=1600 val_ppl=6.7750 val_bpb=1.1847
+train_loss=1.8517 cumulative_train_seconds=32.76
+step=1700 val_ppl=6.6380 val_bpb=1.1720
+train_loss=1.9032 cumulative_train_seconds=34.55
+step=1800 val_ppl=6.5056 val_bpb=1.1595
+train_loss=1.9873 cumulative_train_seconds=36.55
+step=1900 val_ppl=6.4112 val_bpb=1.1505
+train_loss=1.7956 cumulative_train_seconds=38.34
+step=2000 val_ppl=6.3061 val_bpb=1.1403
+train_loss=1.6878 cumulative_train_seconds=40.47
+step=2100 val_ppl=6.2322 val_bpb=1.1330
+train_loss=1.8568 cumulative_train_seconds=42.57
+step=2200 val_ppl=6.0875 val_bpb=1.1184
+train_loss=1.7012 cumulative_train_seconds=44.38
+step=2300 val_ppl=6.0444 val_bpb=1.1140
+train_loss=1.7279 cumulative_train_seconds=46.28
+step=2400 val_ppl=5.9746 val_bpb=1.1068
+train_loss=1.6182 cumulative_train_seconds=48.07
+step=2500 val_ppl=5.9132 val_bpb=1.1004
+train_loss=1.6994 cumulative_train_seconds=49.86
+step=2600 val_ppl=5.7989 val_bpb=1.0883
+train_loss=1.6914 cumulative_train_seconds=51.86
+step=2700 val_ppl=5.7504 val_bpb=1.0831
+train_loss=1.6413 cumulative_train_seconds=54.18
+step=2800 val_ppl=5.6972 val_bpb=1.0774
+train_loss=1.6023 cumulative_train_seconds=56.22
+step=2900 val_ppl=5.6189 val_bpb=1.0688
+train_loss=1.7149 cumulative_train_seconds=58.40
+step=3000 val_ppl=5.5447 val_bpb=1.0606
+train_loss=1.6193 cumulative_train_seconds=60.48
+step=3100 val_ppl=5.4648 val_bpb=1.0516
+train_loss=1.6260 cumulative_train_seconds=62.38
+step=3200 val_ppl=5.4326 val_bpb=1.0479
+train_loss=1.5707 cumulative_train_seconds=64.30
+step=3300 val_ppl=5.3930 val_bpb=1.0434
+train_loss=1.6771 cumulative_train_seconds=66.32
+step=3400 val_ppl=5.3622 val_bpb=1.0399
+train_loss=1.5978 cumulative_train_seconds=68.33
+step=3500 val_ppl=5.3092 val_bpb=1.0337
+train_loss=1.5478 cumulative_train_seconds=70.12
+step=3600 val_ppl=5.2645 val_bpb=1.0285
+train_loss=1.6747 cumulative_train_seconds=71.91
+step=3700 val_ppl=5.2171 val_bpb=1.0229
+train_loss=1.5551 cumulative_train_seconds=73.94
+step=3800 val_ppl=5.1666 val_bpb=1.0169
+train_loss=1.4505 cumulative_train_seconds=76.21
+step=3900 val_ppl=5.1547 val_bpb=1.0154
+train_loss=1.6098 cumulative_train_seconds=78.24
+step=4000 val_ppl=5.1229 val_bpb=1.0116
+train_loss=1.5321 cumulative_train_seconds=80.02
+step=4100 val_ppl=5.0913 val_bpb=1.0078
+train_loss=1.5438 cumulative_train_seconds=82.35
+step=4200 val_ppl=5.0663 val_bpb=1.0047
+train_loss=1.3919 cumulative_train_seconds=84.29
+step=4300 val_ppl=5.0488 val_bpb=1.0026
+train_loss=1.4743 cumulative_train_seconds=86.24
+step=4400 val_ppl=5.0325 val_bpb=1.0006
+train_loss=1.4571 cumulative_train_seconds=88.23
+step=4500 val_ppl=5.0035 val_bpb=0.9970
+train_loss=1.4189 cumulative_train_seconds=90.20
+step=4600 val_ppl=4.9952 val_bpb=0.9960
+train_loss=1.4716 cumulative_train_seconds=92.08
+step=4700 val_ppl=4.9744 val_bpb=0.9934
+train_loss=1.4343 cumulative_train_seconds=94.04
+step=4800 val_ppl=4.9665 val_bpb=0.9924
+train_loss=1.4951 cumulative_train_seconds=95.83
+step=4900 val_ppl=4.9541 val_bpb=0.9908
+train_loss=1.4318 cumulative_train_seconds=97.61
+step=5000 val_ppl=4.9409 val_bpb=0.9892
+train_loss=1.5456 cumulative_train_seconds=99.52
+Best validation PPL: 4.9409; parameters: 4,850,176.
+Saved best.pt, last.pt and summary.json in runs/r5_swiglu.

@@ -1,0 +1,15 @@
+{
+  "nll": 1.5975390887114833,
+  "perplexity": 4.940858436685313,
+  "nll_sum": 179711.9647064209,
+  "bits_per_byte": 0.989189594435645,
+  "n_tokens": 112493,
+  "n_scored_bytes": 262103,
+  "block_size": 128,
+  "evaluation_scheme": "disjoint_predictions_block_reset_v1",
+  "tokenizer": "bpe",
+  "vocab_size": 512,
+  "split": "val",
+  "checkpoint_step": 5000,
+  "parameters": 4850176
+}
