@@ -15,7 +15,7 @@ PRESETS = {
     "rope_swiglu": dict(norm_position="pre", dropout=0.0, pos_encoding="rope", mlp_type="swiglu"),
     "rope_swiglu_drop": dict(norm_position="pre", dropout=0.1, pos_encoding="rope", mlp_type="swiglu"),
 }
-_P = PRESETS[os.environ.get("HW8_PRESET", "rope_swiglu")]
+_P = PRESETS[os.environ.get("HW8_PRESET", "rope_swiglu_drop")]
 
 
 @dataclass
